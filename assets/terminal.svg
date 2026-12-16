@@ -18,8 +18,8 @@
     </rect>
     <g opacity="0">
       <animate attributeName="opacity" calcMode="discrete" dur="41.10s" repeatCount="indefinite" values="0;1;0" keyTimes="0.00000;0.05348;0.13133"/>
-      <text class="out" x="28" y="102" fill="#e5eef5">2017  BSc Informatics &amp; Telecom, NKUA</text>
-      <text class="out" x="28" y="134" fill="#e5eef5">2022  thesis: how far can LoRa/LoRaWAN go?</text>
+      <text class="out" x="28" y="102" fill="#e5eef5">2017 BSc Informatics &amp; Telecom, NKUA</text>
+      <text class="out" x="28" y="134" fill="#e5eef5">2022 MSc Computer &amp; Network Engineering, NKUA</text>
     </g>
   </g>
 
